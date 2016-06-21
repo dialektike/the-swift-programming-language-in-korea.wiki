@@ -4,5 +4,5 @@
 
 * assign: 부여하다.
 * constant: 상수
-* infer: 추론하다.
+* infer: 추정하다.
 * variable: 변수
