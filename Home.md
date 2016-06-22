@@ -1,1 +1,1 @@
-Welcome to the the-swift-programming-language-in-korea wiki!
+여기는 번역을 위한 링크 및 번역 사전을 포함하고 있습니다.
